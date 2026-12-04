@@ -1,0 +1,428 @@
+{
+  "sample_name": "TestCase1 \u2014 BG_00_TestImage2.png",
+  "real_image_dimensions": {
+    "width": 4032,
+    "height": 3024
+  },
+  "global_registration": {
+    "applied": true,
+    "dx_px": 9.2,
+    "dy_px": -14.37,
+    "rotation_deg": 0.476,
+    "ecc_correlation": 0.4904
+  },
+  "summary_counts": {
+    "total_parts_in_cad_json": 32,
+    "visible_parts_evaluated": 14,
+    "occluded_or_hidden_in_cad_view": 18,
+    "present_count": 13,
+    "absent_count": 1,
+    "uncertain_count": 0,
+    "mean_confidence": 0.8256
+  },
+  "present_parts": [
+    "box",
+    "large_washer_5",
+    "large_washer_4",
+    "large_washer_3",
+    "large_washer_2",
+    "large_washer_1",
+    "M8_nuts_3",
+    "hex nut style 1 gradeab_iso-7_BRep_1.019",
+    "hex nut style 1 gradeab_iso-7_BRep_1.020",
+    "hex nut style 1 gradeab_iso-7_BRep_1.021",
+    "hex nut style 1 gradeab_iso-7_BRep_1.017",
+    "hex nut style 1 gradeab_iso-7_BRep_1.018",
+    "hex nut style 1 gradeab_iso-7_BRep_1.028"
+  ],
+  "absent_parts": [
+    "hex nut style 1 gradeab_iso-7_BRep_1.003"
+  ],
+  "uncertain_parts": [],
+  "occluded_cad_parts": [
+    "side_cover",
+    "slanted_plate",
+    "small_washer_2",
+    "small_washer_1",
+    "M10_nuts_5",
+    "M10_nuts_4",
+    "M10_nuts_3",
+    "M10_nuts_2",
+    "M10_nuts_1",
+    "M8_nuts_6",
+    "M8_nuts_5",
+    "M8_nuts_4",
+    "M8_nuts_1",
+    "M8_nuts_2",
+    "hex nut style 1 gradeab_iso-7_BRep_1.004",
+    "hex nut style 1 gradeab_iso-7_BRep_1.001",
+    "hex nut style 1 gradeab_iso-7_BRep_1.002",
+    "hex nut style 1 gradeab_iso-7_BRep_1.027"
+  ],
+  "part_details": [
+    {
+      "part_name": "box",
+      "pixel_value": 2,
+      "status": "Present",
+      "confidence": 0.8613,
+      "cad_area_px": 2672124,
+      "bbox_real": [
+        1250,
+        207,
+        3069,
+        2122
+      ],
+      "local_shift_px": [
+        -8,
+        5
+      ],
+      "metrics": {
+        "edge_recall": 0.99,
+        "grad_support": 0.732,
+        "abs_grad_cos": 0.77,
+        "interior_p95_p5": 52.0,
+        "interior_grad_mean": 17.6,
+        "flat_fraction": 0.605
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "large_washer_5",
+      "pixel_value": 6,
+      "status": "Present",
+      "confidence": 0.8603,
+      "cad_area_px": 13901,
+      "bbox_real": [
+        1512,
+        1920,
+        1744,
+        2076
+      ],
+      "local_shift_px": [
+        0,
+        23
+      ],
+      "metrics": {
+        "edge_recall": 0.816,
+        "grad_support": 0.788,
+        "abs_grad_cos": 0.754,
+        "interior_p95_p5": 37.0,
+        "interior_grad_mean": 37.9,
+        "flat_fraction": 0.059
+      },
+      "reason": "Strong structural & boundary match (detected with +0,+9 px local offset)"
+    },
+    {
+      "part_name": "large_washer_4",
+      "pixel_value": 7,
+      "status": "Present",
+      "confidence": 0.759,
+      "cad_area_px": 25263,
+      "bbox_real": [
+        1386,
+        927,
+        1668,
+        1184
+      ],
+      "local_shift_px": [
+        -20,
+        10
+      ],
+      "metrics": {
+        "edge_recall": 0.756,
+        "grad_support": 0.734,
+        "abs_grad_cos": 0.754,
+        "interior_p95_p5": 36.0,
+        "interior_grad_mean": 19.9,
+        "flat_fraction": 0.165
+      },
+      "reason": "Strong structural & boundary match (detected with -8,+4 px local offset)"
+    },
+    {
+      "part_name": "large_washer_3",
+      "pixel_value": 8,
+      "status": "Present",
+      "confidence": 0.8692,
+      "cad_area_px": 12512,
+      "bbox_real": [
+        2568,
+        1867,
+        2795,
+        2036
+      ],
+      "local_shift_px": [
+        20,
+        8
+      ],
+      "metrics": {
+        "edge_recall": 0.734,
+        "grad_support": 0.759,
+        "abs_grad_cos": 0.774,
+        "interior_p95_p5": 70.0,
+        "interior_grad_mean": 42.0,
+        "flat_fraction": 0.039
+      },
+      "reason": "Strong structural & boundary match (detected with +8,+3 px local offset)"
+    },
+    {
+      "part_name": "large_washer_2",
+      "pixel_value": 9,
+      "status": "Present",
+      "confidence": 0.8721,
+      "cad_area_px": 17049,
+      "bbox_real": [
+        2036,
+        1449,
+        2286,
+        1651
+      ],
+      "local_shift_px": [
+        0,
+        10
+      ],
+      "metrics": {
+        "edge_recall": 0.916,
+        "grad_support": 0.739,
+        "abs_grad_cos": 0.743,
+        "interior_p95_p5": 45.7,
+        "interior_grad_mean": 32.8,
+        "flat_fraction": 0.056
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "large_washer_1",
+      "pixel_value": 10,
+      "status": "Present",
+      "confidence": 0.7991,
+      "cad_area_px": 23390,
+      "bbox_real": [
+        2636,
+        885,
+        2911,
+        1137
+      ],
+      "local_shift_px": [
+        -25,
+        -5
+      ],
+      "metrics": {
+        "edge_recall": 0.679,
+        "grad_support": 0.68,
+        "abs_grad_cos": 0.721,
+        "interior_p95_p5": 35.0,
+        "interior_grad_mean": 40.5,
+        "flat_fraction": 0.13
+      },
+      "reason": "Strong structural & boundary match (detected with -10,-2 px local offset)"
+    },
+    {
+      "part_name": "M8_nuts_3",
+      "pixel_value": 16,
+      "status": "Present",
+      "confidence": 0.8243,
+      "cad_area_px": 6473,
+      "bbox_real": [
+        2583,
+        625,
+        2654,
+        733
+      ],
+      "local_shift_px": [
+        3,
+        -18
+      ],
+      "metrics": {
+        "edge_recall": 0.762,
+        "grad_support": 0.657,
+        "abs_grad_cos": 0.657,
+        "interior_p95_p5": 82.0,
+        "interior_grad_mean": 37.7,
+        "flat_fraction": 0.359
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "pixel_value": 22,
+      "status": "Present",
+      "confidence": 0.8755,
+      "cad_area_px": 20251,
+      "bbox_real": [
+        2565,
+        1880,
+        2737,
+        2036
+      ],
+      "local_shift_px": [
+        -18,
+        -13
+      ],
+      "metrics": {
+        "edge_recall": 0.824,
+        "grad_support": 0.75,
+        "abs_grad_cos": 0.728,
+        "interior_p95_p5": 78.0,
+        "interior_grad_mean": 74.7,
+        "flat_fraction": 0.027
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "pixel_value": 23,
+      "status": "Present",
+      "confidence": 0.8632,
+      "cad_area_px": 24810,
+      "bbox_real": [
+        2074,
+        1477,
+        2250,
+        1656
+      ],
+      "local_shift_px": [
+        -3,
+        0
+      ],
+      "metrics": {
+        "edge_recall": 0.846,
+        "grad_support": 0.681,
+        "abs_grad_cos": 0.739,
+        "interior_p95_p5": 102.6,
+        "interior_grad_mean": 84.3,
+        "flat_fraction": 0.061
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "pixel_value": 24,
+      "status": "Present",
+      "confidence": 0.8937,
+      "cad_area_px": 30681,
+      "bbox_real": [
+        2732,
+        958,
+        2946,
+        1147
+      ],
+      "local_shift_px": [
+        30,
+        15
+      ],
+      "metrics": {
+        "edge_recall": 0.883,
+        "grad_support": 0.793,
+        "abs_grad_cos": 0.708,
+        "interior_p95_p5": 91.8,
+        "interior_grad_mean": 67.3,
+        "flat_fraction": 0.075
+      },
+      "reason": "Strong structural & boundary match (detected with +12,+6 px local offset)"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "pixel_value": 25,
+      "status": "Present",
+      "confidence": 0.839,
+      "cad_area_px": 31491,
+      "bbox_real": [
+        1431,
+        985,
+        1620,
+        1194
+      ],
+      "local_shift_px": [
+        -20,
+        23
+      ],
+      "metrics": {
+        "edge_recall": 0.776,
+        "grad_support": 0.657,
+        "abs_grad_cos": 0.702,
+        "interior_p95_p5": 56.6,
+        "interior_grad_mean": 71.4,
+        "flat_fraction": 0.111
+      },
+      "reason": "Strong structural & boundary match (detected with -8,+9 px local offset)"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "pixel_value": 26,
+      "status": "Present",
+      "confidence": 0.9046,
+      "cad_area_px": 20102,
+      "bbox_real": [
+        1542,
+        1945,
+        1698,
+        2104
+      ],
+      "local_shift_px": [
+        -5,
+        15
+      ],
+      "metrics": {
+        "edge_recall": 0.874,
+        "grad_support": 0.808,
+        "abs_grad_cos": 0.771,
+        "interior_p95_p5": 69.3,
+        "interior_grad_mean": 71.5,
+        "flat_fraction": 0.036
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "pixel_value": 27,
+      "status": "Absent",
+      "confidence": 0.426,
+      "cad_area_px": 3107,
+      "bbox_real": [
+        1240,
+        895,
+        1273,
+        1023
+      ],
+      "local_shift_px": [
+        -8,
+        8
+      ],
+      "metrics": {
+        "edge_recall": 1.0,
+        "grad_support": 0.934,
+        "abs_grad_cos": 0.705,
+        "interior_p95_p5": 54.4,
+        "interior_grad_mean": 130.2,
+        "flat_fraction": 0.0
+      },
+      "reason": "Protruding CAD region matches background appearance (no physical protrusion found)"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "pixel_value": 32,
+      "status": "Present",
+      "confidence": 0.9111,
+      "cad_area_px": 5552,
+      "bbox_real": [
+        2490,
+        665,
+        2586,
+        726
+      ],
+      "local_shift_px": [
+        -8,
+        -3
+      ],
+      "metrics": {
+        "edge_recall": 0.787,
+        "grad_support": 0.942,
+        "abs_grad_cos": 0.68,
+        "interior_p95_p5": 117.9,
+        "interior_grad_mean": 82.4,
+        "flat_fraction": 0.083
+      },
+      "reason": "Strong boundary contour alignment, gradient orientation, and 3D relief"
+    }
+  ]
+}

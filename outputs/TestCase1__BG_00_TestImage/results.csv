@@ -1,0 +1,15 @@
+ID,Part Name,Pixel / Stencil Value,Status,Confidence,CAD Area (px),Edge Recall,Gradient Support,Orientation Cos,Flat Fraction,Local Shift (px),Diagnostic Note
+1,box,2,Present,0.812,2672107,0.922,0.681,0.746,0.61,"(-5, +5)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+2,large_washer_5,6,Present,0.857,13897,0.818,0.78,0.749,0.059,"(+0, +23)","Strong structural & boundary match (detected with +0,+9 px local offset)"
+3,large_washer_4,7,Present,0.759,25261,0.755,0.732,0.754,0.164,"(-20, +10)","Strong structural & boundary match (detected with -8,+4 px local offset)"
+4,large_washer_3,8,Present,0.872,12519,0.755,0.757,0.777,0.034,"(+23, +5)","Strong structural & boundary match (detected with +9,+2 px local offset)"
+5,large_washer_2,9,Present,0.875,17049,0.913,0.751,0.756,0.055,"(+0, +8)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+6,large_washer_1,10,Absent,0.033,23388,0.0,0.003,0.335,0.986,"(+0, +8)",Smooth uniform surface with no structural edges or 3D relief (part removed/missing)
+7,M8_nuts_3,16,Present,0.811,6475,0.688,0.686,0.662,0.366,"(+0, -18)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+8,hex nut style 1 gradeab_iso-7_BRep_1.019,22,Present,0.867,20253,0.815,0.724,0.725,0.026,"(-15, -13)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+9,hex nut style 1 gradeab_iso-7_BRep_1.020,23,Present,0.863,24808,0.858,0.673,0.736,0.061,"(-3, +0)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+10,hex nut style 1 gradeab_iso-7_BRep_1.021,24,Absent,0.046,30679,0.0,0.059,0.417,0.981,"(+3, +18)",Smooth uniform surface with no structural edges or 3D relief (part removed/missing)
+11,hex nut style 1 gradeab_iso-7_BRep_1.017,25,Present,0.842,31492,0.78,0.663,0.707,0.11,"(-20, +23)","Strong structural & boundary match (detected with -8,+9 px local offset)"
+12,hex nut style 1 gradeab_iso-7_BRep_1.018,26,Present,0.9,20100,0.87,0.803,0.75,0.037,"(-3, +15)","Strong boundary contour alignment, gradient orientation, and 3D relief"
+13,hex nut style 1 gradeab_iso-7_BRep_1.003,27,Absent,0.426,3107,1.0,0.938,0.703,0.0,"(-8, +8)",Protruding CAD region matches background appearance (no physical protrusion found)
+14,hex nut style 1 gradeab_iso-7_BRep_1.028,32,Present,0.904,5553,0.767,0.934,0.669,0.073,"(-8, -5)","Strong boundary contour alignment, gradient orientation, and 3D relief"
